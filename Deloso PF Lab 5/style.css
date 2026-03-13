@@ -1,0 +1,67 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    background-color: #53012a; /* Dark VS Code-ish background */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #570033; /* Light gray text */
+}
+
+.timer-container {
+    align-items: center;
+    background-color: #ffffff; 
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.4);
+    text-align: center;
+    width: 300px;
+    height: 400px;
+}
+
+.timer-display {
+    font-size: 4em;
+    font-weight: bold;
+    margin-bottom: 30px;
+    color: #660022; 
+}
+
+.controls button {
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 8px;
+    font-size: 1.1em;
+    min-width: 200px;
+}
+
+#startButton {
+    background-color: #68b403; 
+}
+
+#startButton:hover {
+    background-color: #012e0a;
+}
+
+#pauseButton {
+    background-color: #f0ee8a; 
+    color: #000000; 
+}
+
+#pauseButton:hover {
+    background-color: #ffe600;
+}
+
+#stopButton {
+    background-color: #e46471; 
+}
+
+#stopButton:hover {
+    background-color: #99000f;
+}
+
+.controls button:disabled {
+    background-color: #ffffff;
+    margin:8px;
+}
